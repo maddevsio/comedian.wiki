@@ -1,4 +1,5 @@
 Comedian project consist of the following main packages:
+
 /api - provides all methods to interact with slash commmands configured for comedian
 
 /chat - uses slack APIs to interact with chat (send and handle messages, different events, etc.)
