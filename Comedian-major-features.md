@@ -1,10 +1,10 @@
+Handle standups 
+
 Manage standupers
 
 Manage standup deadlines in channels 
 
 Manage individual timetables (schedules) for standupers
-
-Handle standups 
 
 Remind about standup deadlines for channels and individuals
 
