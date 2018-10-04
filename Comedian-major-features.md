@@ -12,7 +12,7 @@ Tag non reporters in projects' channels in projects' channels and message them w
 
 Generate reports on projects, users or users in projects 
 
-Generate reports on people who did not work enough (need Team Monitoring integratoin) 
+Generate reports on people who did not work enough (need Team Monitoring integration) 
 
 Switch languages (english - russian ) 
 
