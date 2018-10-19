@@ -1,6 +1,7 @@
 # Comedian
 
 Стендап бот для Slack
+
 Цель проекта - автоматизация ежедневных ремоут стендап встречь 
 
 ![](https://travis-ci.org/maddevsio/comedian.svg?branch=master)
